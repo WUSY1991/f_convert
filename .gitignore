@@ -1,0 +1,21 @@
+# 原始的独立转换脚本目录（存档参考，不入库）
+f_bin2rom/
+f_dat_to_bin/
+f_dat_to_bin_pro/
+f_hex2rom/
+f_hextobin/
+f_rom2bin/
+f_rom2dat/
+f_rom2h/
+
+# 构建产物
+f_c.exe
+out/
+build/
+dist/
+__pycache__/
+*.spec
+
+# 测试临时目录
+_t*/
+_regen/
